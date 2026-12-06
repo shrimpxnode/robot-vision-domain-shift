@@ -1,0 +1,26 @@
+RGB only — historical notebook output (selected lines)
+Ultralytics 8.4.58 🚀 Python-3.12.13 torch-2.11.0+cu128 CUDA:0 (NVIDIA A100-SXM4-40GB, 40441MiB)
+val: Scanning /content/drive/MyDrive/dataset_cv/YOLOdataset/test/labels.cache... 97 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 97/97 31.3Mit/s 0.0s
+                   all         97        111      0.773      0.805      0.736      0.462
+                ladder         51         52      0.888      0.865      0.831      0.597
+                  wall         34         37      0.741      0.838      0.737      0.517
+                corner         21         22      0.691      0.711       0.64      0.271
+[test] mAP50=0.736  mAP50-95=0.462
+класс       AP50   AP50-95
+ladder     0.831     0.597
+wall       0.737     0.517
+corner     0.640     0.271
+
+RGB + depth — historical notebook output (selected lines)
+Ultralytics 8.4.58 🚀 Python-3.12.13 torch-2.11.0+cu128 CUDA:0 (NVIDIA A100-SXM4-40GB, 40441MiB)
+val: Scanning /content/drive/MyDrive/dataset_cv/YOLOdataset_rgb_depth/test/labels... 125 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 125/125 248.4it/s 0.5s
+                   all        125        144      0.642      0.644      0.635      0.397
+                ladder         65         66      0.829      0.803      0.823      0.513
+                  wall         44         48      0.752      0.729      0.735      0.506
+                corner         29         30      0.346        0.4      0.348      0.173
+[test] mAP50=0.635  mAP50-95=0.397
+класс       AP50   AP50-95
+ladder     0.823     0.513
+wall       0.735     0.506
+corner     0.348     0.173
+

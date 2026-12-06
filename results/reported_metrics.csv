@@ -1,0 +1,6 @@
+metric,rgb_only,rgb_plus_depth,delta_from_rounded_values
+mAP50,0.736,0.635,-0.101
+mAP50-95,0.462,0.397,-0.065
+Ladder AP50-95,0.597,0.513,-0.084
+Wall AP50-95,0.517,0.506,-0.011
+Corner AP50-95,0.271,0.173,-0.098
